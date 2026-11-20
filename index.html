@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <title>北海道四季旅遊指南</title>
+    <style>
+        body { color: #e2e8f0; background: #0f172a; }
+        
+        ul > li > ul > li {
+            color: #bae6fd; 
+        }
+
+        ul > li > ul > li > ul > li {
+            color: #5eead4; 
+            text-decoration: overline wavy #5eead4 2px;
+        }
+        
+        ul {
+            list-style-type: square;
+        }
+        
+        #IDtest { 
+            background: #f8fafc;
+            padding: 10px;
+        }
+        .Ptest {
+            color: #0284c7; 
+            font-weight: bold;
+        }
+        [class] {
+            text-align: center; 
+            font-size: medium; 
+            line-height: 1.5; 
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        #IDtest li {
+            color: #1e293b;
+        }
+        h1 {
+            color: #38bdf8; 
+            font-size: xx-large; 
+            font-weight: bold; 
+            text-align: center;
+        }
+        h2 > a {
+            display: inline-block;
+        }
+        h2 > a::first-line {
+            color: #c084fc; /* 薰衣草紫 */
+        }
+        
+        /* 4. ::after 偽元素文字與顏色 */
+        a::after {
+            content: " ❄ 北海道必去"; 
+            color: #94a3b8;
+        }
+        a:link {
+            color: #fde047; /* 溫暖黃 */
+        }
+        a:visited {
+            color: #38bdf8; /* 點擊後變流冰藍 */
+        }
+        
+        /* 5. 圖片區塊樣式 */
+        .photo {
+            opacity: 0.85;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .photo img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        * {
+            font-family: "Microsoft JhengHei UI", "微軟正黑體", sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>北海道四季旅遊指南</h1>
+    <ul>
+        <li>道央地區
+            <ul>
+                <li>札幌市
+                    <ul>
+                        <li>大通公園雪祭（套用波浪上劃線）</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>道南地區：函館夜景</li>
+    </ul>
+    <div id="IDtest">
+        <p class="Ptest">北海道必吃美食</p>
+        <ul>
+            <li class="seafood">函館海鮮丼</li>
+            <li class="soup-curry">札幌湯咖哩</li>
+            <li class="bbq">成吉思汗烤羊肉</li>
+            <li class="dessert">小樽雙層起司蛋糕</li>
+        </ul>
+    </div>
+    <div>
+        <p class="Ptest">四季代表景點</p>
+        <h2>
+            <a href="#spring">春・松前公園櫻花</a><br>
+            <a href="#summer">夏・富良野薰衣草</a><br>
+            <a href="#autumn">秋・定山溪紅葉</a><br>
+            <a href="#winter">冬・網走破冰船</a>
+        </h2>
+    </div>
+    <div class="photo">
+        <img src="https://picsum.photos" alt="北海道雪山風景">
+    </div>
+</body>
+</html>
